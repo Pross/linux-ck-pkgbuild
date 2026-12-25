@@ -6,7 +6,7 @@
 # targets "build a working -ck kernel + headers", not full upstream parity.
 pkgbase=linux-ck
 pkgname=(linux-ck linux-ck-headers)
-pkgver=7.3.5.ck1
+pkgver=7.4.ck1
 pkgrel=1
 pkgdesc='Linux kernel with Con Kolivas (-ck/MuQSS) scheduler and latency patches'
 arch=(x86_64)
@@ -14,19 +14,19 @@ url='https://github.com/ckolivas/linux'
 license=(GPL2)
 makedepends=(bc kmod libelf pahole cpio perl tar xz)
 options=(!strip)
-_srcname=linux-7.3.5
+_srcname=linux-7.4
 
 # The ck patch is fetched from GitHub's compare endpoint where one exists for
 # this tag, and shipped alongside this PKGBUILD where one doesn't -- see the
 # README on why point-release ck tags have no usable compare base.
 source=(
-  "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.5.tar.xz"
-  "ck.patch::https://github.com/ckolivas/linux/compare/torvalds:v7.3...ckolivas:v7.3-ck1.diff"
+  "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz"
+  "ck.patch::https://github.com/ckolivas/linux/compare/torvalds:v7.4...ckolivas:v7.4-ck1.diff"
   'config'
 )
 sha256sums=(
-  '8f293f83d54f0b7b9be56863ebc5e4ea79d73e530b4ae55c572be97ef39f0990'
-  '5c3de772c5ac3abd88ef2a2e7392503756e306f4e8267eeff30bb589aa8446e0'
+  '59e4a4492710120c2bbbb4308a230137d40e5c3addfda656ef443153f02c5db6'
+  '99c6ddeadd3115b3c7d6b3da47ea3b9a735e5a31e312fe12590d5b1ac17423b3'
   'SKIP'
 )
 
