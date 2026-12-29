@@ -6,7 +6,7 @@
 # targets "build a working -ck kernel + headers", not full upstream parity.
 pkgbase=linux-ck
 pkgname=(linux-ck linux-ck-headers)
-pkgver=7.4.ck1
+pkgver=7.4.ck2
 pkgrel=1
 pkgdesc='Linux kernel with Con Kolivas (-ck/MuQSS) scheduler and latency patches'
 arch=(x86_64)
@@ -21,12 +21,12 @@ _srcname=linux-7.4
 # README on why point-release ck tags have no usable compare base.
 source=(
   "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz"
-  "ck.patch::https://github.com/ckolivas/linux/compare/torvalds:v7.4...ckolivas:v7.4-ck1.diff"
+  "ck.patch::https://github.com/ckolivas/linux/compare/torvalds:v7.4...ckolivas:v7.4-ck2.diff"
   'config'
 )
 sha256sums=(
   '59e4a4492710120c2bbbb4308a230137d40e5c3addfda656ef443153f02c5db6'
-  '99c6ddeadd3115b3c7d6b3da47ea3b9a735e5a31e312fe12590d5b1ac17423b3'
+  '2caf69e6104f10d7a818dbcd4ac51ffbe49887eb4dd2a5b3002ed6477ae9e55e'
   'SKIP'
 )
 
